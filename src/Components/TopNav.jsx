@@ -14,7 +14,7 @@ export default function TopNav({ onMenuClick }) {
                 </button>
                 <div className="flex items-center space-x-1 cursor-pointer">
                     <img
-                        src="/logo.png"
+                        src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aWNvbnxlbnwwfHwwfHx8MA%3D%3D"
                         alt="Logo"
                         className="h-5"
                     />
@@ -51,7 +51,7 @@ export default function TopNav({ onMenuClick }) {
                     </span>
                 </button>
                 <img
-                    src="https://via.placeholder.com/32"
+                    src="https://images.unsplash.com/photo-1742201835839-33a959b5d97e?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxNnx8fGVufDB8fHx8fA%3D%3D"
                     alt="User Avatar"
                     className="w-8 h-8 rounded-full cursor-pointer"
                 />
